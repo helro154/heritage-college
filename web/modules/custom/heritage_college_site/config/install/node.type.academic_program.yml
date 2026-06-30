@@ -1,0 +1,10 @@
+langcode: en
+status: true
+dependencies: {  }
+name: 'Academic Program'
+type: academic_program
+description: 'Degree and certificate programs offered by Heritage College.'
+help: ''
+new_revision: true
+preview_mode: 1
+display_submitted: false

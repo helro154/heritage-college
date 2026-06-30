@@ -1,0 +1,10 @@
+langcode: en
+status: true
+dependencies: {  }
+name: 'Student Success Story'
+type: student_success_story
+description: 'Student and alumni achievement stories.'
+help: ''
+new_revision: true
+preview_mode: 1
+display_submitted: false
