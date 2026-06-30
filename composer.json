@@ -24,6 +24,7 @@
         "drupal/metatag": "^2.2",
         "drupal/paragraphs": "^1.21",
         "drupal/pathauto": "^1.15",
+        "drupal/twig_tweak": "^3.4",
         "drush/drush": "^13.7"
     },
     "conflict": {
