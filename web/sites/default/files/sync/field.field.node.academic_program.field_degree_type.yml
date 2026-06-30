@@ -1,0 +1,21 @@
+uuid: 2163b6bd-0e4a-4d7c-b117-8ff709b6d59b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_degree_type
+    - node.type.academic_program
+  module:
+    - options
+id: node.academic_program.field_degree_type
+field_name: field_degree_type
+entity_type: node
+bundle: academic_program
+label: 'Degree Type'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string
