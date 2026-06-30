@@ -1,0 +1,23 @@
+uuid: acc84f91-f247-4056-9679-d1d21ae2c21b
+langcode: en
+status: true
+dependencies:
+  module:
+    - search
+  theme:
+    - heritage_college
+_core:
+  default_config_hash: _nZjxxdypO6xrOAJkCYD81v0L7wh2zbCAVO7_C-UKIc
+id: heritage_college_search_form_narrow
+theme: heritage_college
+region: primary_menu
+weight: -4
+provider: null
+plugin: search_form_block
+settings:
+  id: search_form_block
+  label: 'Search form (narrow)'
+  label_display: '0'
+  provider: search
+  page_id: null
+visibility: {  }

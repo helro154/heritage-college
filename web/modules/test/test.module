@@ -1,0 +1,18 @@
+<?php
+
+declare(strict_types=1);
+
+/**
+ * @file
+ * Primary module hooks for test module.
+ */
+
+/**
+ * Implements hook_entity_bundle_info_alter().
+ */
+function test_entity_bundle_info_alter(array &$bundles): void {
+  if (isset($bundles['node']['article'])) {
+    // phpcs:ignore Drupal.Classes.FullyQualifiedNamespace.UseStatementMissing
+    $bundles['node']['article']['class'] = \Drupal\test\Entity\Node\Article::class;
+  }
+}

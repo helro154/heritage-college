@@ -1,0 +1,13 @@
+name: Heritage College
+type: theme
+description: 'Responsive orange and blue college-style Drupal theme.'
+core_version_requirement: ^10 || ^11
+base theme: claro
+libraries:
+  - heritage_college/global
+regions:
+  header: Header
+  primary_menu: Primary menu
+  hero: Hero
+  content: Content
+  footer: Footer

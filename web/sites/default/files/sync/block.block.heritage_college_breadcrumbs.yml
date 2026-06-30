@@ -1,0 +1,22 @@
+uuid: 1c610643-3177-4ea1-a5ad-5413fd2f36c9
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - heritage_college
+_core:
+  default_config_hash: VhBzWb7lMRtIOg9G7VSw_0uopi-7zXeHq4vXqqV1HFE
+id: heritage_college_breadcrumbs
+theme: heritage_college
+region: header
+weight: 0
+provider: null
+plugin: system_breadcrumb_block
+settings:
+  id: system_breadcrumb_block
+  label: Breadcrumbs
+  label_display: '0'
+  provider: system
+visibility: {  }

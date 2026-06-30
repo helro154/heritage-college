@@ -1,0 +1,20 @@
+uuid: ed9e857c-39c8-4a8d-a4ba-f404d57c7300
+langcode: en
+status: true
+dependencies:
+  theme:
+    - heritage_college
+_core:
+  default_config_hash: Q9_2whdOj1YIomfvsIfopROW4FT_X5pY0DjdOiOaQ5U
+id: heritage_college_primary_admin_actions
+theme: heritage_college
+region: header
+weight: -5
+provider: null
+plugin: local_actions_block
+settings:
+  id: local_actions_block
+  label: 'Primary admin actions'
+  label_display: '0'
+  provider: core
+visibility: {  }

@@ -1,0 +1,20 @@
+uuid: 60559d1f-9a30-4f03-9ff4-51ee0e247123
+langcode: en
+status: true
+dependencies:
+  theme:
+    - heritage_college
+_core:
+  default_config_hash: 6aOgWsNTXjqrDm98TXSAjP6qd2nCijD1xw45MrnbK-Y
+id: heritage_college_page_title
+theme: heritage_college
+region: header
+weight: -5
+provider: null
+plugin: page_title_block
+settings:
+  id: page_title_block
+  label: 'Page title'
+  label_display: '0'
+  provider: core
+visibility: {  }

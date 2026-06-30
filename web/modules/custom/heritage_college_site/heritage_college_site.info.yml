@@ -1,0 +1,16 @@
+name: Heritage College Site
+type: module
+description: 'Provides content types, fields, views, and site configuration for the Heritage College demo site.'
+core_version_requirement: ^10 || ^11
+package: Heritage College
+dependencies:
+  - drupal:node
+  - drupal:text
+  - drupal:field
+  - drupal:media
+  - drupal:media_library
+  - drupal:image
+  - drupal:datetime
+  - drupal:link
+  - drupal:views
+

@@ -1,0 +1,22 @@
+uuid: 2359ebd6-769d-4f8c-80fd-46d7ef20c4aa
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - heritage_college
+_core:
+  default_config_hash: erQSEZF2XUjNmgTl0uNRBzmg18ZGXwUcw2FhApoeuHk
+id: heritage_college_content
+theme: heritage_college
+region: content
+weight: 0
+provider: null
+plugin: system_main_block
+settings:
+  id: system_main_block
+  label: 'Main page content'
+  label_display: '0'
+  provider: system
+visibility: {  }

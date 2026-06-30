@@ -1,0 +1,42 @@
+<header class="site-header">
+  <div class="logo">HU</div>
+  <div class="brand">
+    <strong>Heritage</strong>
+    <span>College</span>
+  </div>
+
+  <nav class="main-nav">
+    <a href="/">Home</a>
+    <a href="/about">About</a>
+    <a href="/academics">Academics</a>
+    <a href="/admissions">Admissions</a>
+    <a href="/news">News</a>
+    <a href="/contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-overlay">
+    <h1>Your Future Starts Here</h1>
+    <p>Experience an education that inspires, challenges, and prepares you to lead.</p>
+    <div class="hero-buttons">
+      <a href="/academics" class="btn btn-primary">Explore Programs</a>
+      <a href="/about" class="btn btn-secondary">Visit Campus</a>
+    </div>
+  </div>
+</section>
+
+<section class="quick-links">
+  <a href="/academics">Academics</a>
+  <a href="/admissions">Admissions</a>
+  <a href="/news">News & Events</a>
+  <a href="/contact">Contact Us</a>
+</section>
+
+<main class="main-content">
+  {{ page.content }}
+</main>
+
+<footer class="site-footer">
+  <p>&copy; {{ "now"|date("Y") }} Heritage College. All rights reserved.</p>
+</footer>
