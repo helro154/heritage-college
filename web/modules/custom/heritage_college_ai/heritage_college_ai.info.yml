@@ -1,0 +1,7 @@
+name: Heritage College AI
+type: module
+description: 'Adds a custom Claude-powered backend assistant for the Heritage College Drupal demo.'
+core_version_requirement: ^10 || ^11
+package: Heritage College
+dependencies:
+  - drupal:system

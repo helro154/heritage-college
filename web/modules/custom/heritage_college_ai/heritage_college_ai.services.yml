@@ -1,0 +1,4 @@
+services:
+  heritage_college_ai.claude_client:
+    class: Drupal\heritage_college_ai\Service\ClaudeClient
+    arguments: ['@http_client', '@config.factory']

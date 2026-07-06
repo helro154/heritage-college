@@ -1,0 +1,7 @@
+heritage_college_ai.assistant:
+  path: '/admin/heritage-college/ai-assistant'
+  defaults:
+    _form: '\Drupal\heritage_college_ai\Form\AiAssistantForm'
+    _title: 'Heritage College AI Assistant'
+  requirements:
+    _permission: 'administer site configuration'

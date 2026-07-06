@@ -1,0 +1,7 @@
+heritage_college_devtools.dashboard:
+  path: '/admin/heritage-college/devtools'
+  defaults:
+    _form: '\Drupal\heritage_college_devtools\Form\DevToolsDashboardForm'
+    _title: 'Heritage College DevTools'
+  requirements:
+    _permission: 'administer site configuration'

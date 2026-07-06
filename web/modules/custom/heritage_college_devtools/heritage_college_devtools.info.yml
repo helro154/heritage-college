@@ -1,0 +1,7 @@
+name: Heritage College DevTools
+type: module
+description: 'Developer tools and AI assistant for the Heritage College CMS portfolio project.'
+core_version_requirement: ^10 || ^11
+package: Heritage College
+dependencies:
+  - drupal:system

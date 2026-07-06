@@ -1,0 +1,6 @@
+heritage_college_ai.assistant:
+  title: 'AI Assistant'
+  description: 'Claude-powered backend assistant for Drupal development tasks.'
+  route_name: heritage_college_ai.assistant
+  parent: system.admin_config
+  weight: 100
