@@ -1,0 +1,9 @@
+heritage_college_devtools.dashboard:
+  route_name: heritage_college_devtools.dashboard
+  title: 'Dashboard'
+  base_route: heritage_college_devtools.dashboard
+
+heritage_college_devtools.settings:
+  route_name: heritage_college_devtools.settings
+  title: 'Settings'
+  base_route: heritage_college_devtools.dashboard

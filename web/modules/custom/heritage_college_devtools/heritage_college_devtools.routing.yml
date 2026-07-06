@@ -5,3 +5,11 @@ heritage_college_devtools.dashboard:
     _title: 'Heritage College DevTools'
   requirements:
     _permission: 'administer site configuration'
+
+heritage_college_devtools.settings:
+  path: '/admin/heritage-college/devtools/settings'
+  defaults:
+    _form: '\Drupal\heritage_college_devtools\Form\DevToolsSettingsForm'
+    _title: 'DevTools Settings'
+  requirements:
+    _permission: 'administer site configuration'
