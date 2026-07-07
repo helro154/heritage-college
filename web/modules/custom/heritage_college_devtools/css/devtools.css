@@ -1,0 +1,16 @@
+.hc-devtools-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+.hc-devtools-card {
+  border: 1px solid #d6d6d6;
+  border-radius: 8px;
+  padding: 1rem;
+  background: #fff;
+}
+.hc-devtools-card a {
+  font-weight: 700;
+  font-size: 1.05rem;
+}

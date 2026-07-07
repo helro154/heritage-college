@@ -1,0 +1,7 @@
+access heritage college devtools:
+  title: 'Access Heritage College DevTools'
+  description: 'Access the Heritage College developer toolkit.'
+administer heritage college devtools:
+  title: 'Administer Heritage College DevTools'
+  description: 'Configure AI providers and developer toolkit settings.'
+  restrict access: true

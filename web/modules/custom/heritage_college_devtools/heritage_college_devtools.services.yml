@@ -1,0 +1,20 @@
+services:
+  heritage_college_devtools.anthropic_provider:
+    class: Drupal\heritage_college_devtools\AI\AnthropicProvider
+    arguments: ['@http_client', '@config.factory', '@logger.channel.heritage_college_devtools']
+  heritage_college_devtools.prompt_builder:
+    class: Drupal\heritage_college_devtools\AI\PromptBuilder
+  heritage_college_devtools.provider_manager:
+    class: Drupal\heritage_college_devtools\AI\ProviderManager
+    arguments: ['@config.factory', '@heritage_college_devtools.anthropic_provider']
+  heritage_college_devtools.module_generator:
+    class: Drupal\heritage_college_devtools\Generator\ModuleGenerator
+  heritage_college_devtools.project_inspector:
+    class: Drupal\heritage_college_devtools\Inspector\ProjectInspector
+    arguments: ['@module_handler', '@theme_handler', '@entity_type.manager']
+  heritage_college_devtools.route_inspector:
+    class: Drupal\heritage_college_devtools\Inspector\RouteInspector
+    arguments: ['@router.route_provider']
+  logger.channel.heritage_college_devtools:
+    parent: logger.channel_base
+    arguments: ['heritage_college_devtools']

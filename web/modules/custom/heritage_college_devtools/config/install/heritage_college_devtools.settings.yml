@@ -1,0 +1,4 @@
+ai_provider: anthropic
+anthropic_api_key: ''
+anthropic_model: claude-sonnet-4-5
+max_tokens: 1200

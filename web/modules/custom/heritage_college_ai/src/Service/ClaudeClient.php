@@ -30,7 +30,7 @@ class ClaudeClient {
         'content-type' => 'application/json',
       ],
       'json' => [
-        'model' => 'claude-3-5-sonnet-latest',
+        'model' => 'claude-sonnet-4-5',
         'max_tokens' => 1200,
         'messages' => [
           [

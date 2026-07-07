@@ -1,6 +1,6 @@
 heritage_college_devtools.dashboard:
   title: 'Heritage College DevTools'
-  description: 'Developer tools and AI assistant for Heritage College CMS.'
+  description: 'Developer toolkit for Heritage College CMS.'
   route_name: heritage_college_devtools.dashboard
   parent: system.admin_config_development
   weight: 100

@@ -1,0 +1,8 @@
+devtools:
+  css:
+    theme:
+      css/devtools.css: {}
+  js:
+    js/devtools.js: {}
+  dependencies:
+    - core/drupal

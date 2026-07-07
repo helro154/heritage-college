@@ -1,10 +1,10 @@
 heritage_college_devtools.dashboard:
   path: '/admin/heritage-college/devtools'
   defaults:
-    _form: '\Drupal\heritage_college_devtools\Form\DevToolsDashboardForm'
+    _controller: '\Drupal\heritage_college_devtools\Controller\DevToolsDashboardController::dashboard'
     _title: 'Heritage College DevTools'
   requirements:
-    _permission: 'administer site configuration'
+    _permission: 'access heritage college devtools'
 
 heritage_college_devtools.settings:
   path: '/admin/heritage-college/devtools/settings'
@@ -12,4 +12,36 @@ heritage_college_devtools.settings:
     _form: '\Drupal\heritage_college_devtools\Form\DevToolsSettingsForm'
     _title: 'DevTools Settings'
   requirements:
-    _permission: 'administer site configuration'
+    _permission: 'administer heritage college devtools'
+
+heritage_college_devtools.ai_assistant:
+  path: '/admin/heritage-college/devtools/ai-assistant'
+  defaults:
+    _form: '\Drupal\heritage_college_devtools\Form\AiAssistantForm'
+    _title: 'AI Assistant'
+  requirements:
+    _permission: 'access heritage college devtools'
+
+heritage_college_devtools.module_generator:
+  path: '/admin/heritage-college/devtools/module-generator'
+  defaults:
+    _form: '\Drupal\heritage_college_devtools\Form\ModuleGeneratorForm'
+    _title: 'Module Generator'
+  requirements:
+    _permission: 'access heritage college devtools'
+
+heritage_college_devtools.route_explorer:
+  path: '/admin/heritage-college/devtools/routes'
+  defaults:
+    _controller: '\Drupal\heritage_college_devtools\Controller\RouteExplorerController::list'
+    _title: 'Route Explorer'
+  requirements:
+    _permission: 'access heritage college devtools'
+
+heritage_college_devtools.project_inspector:
+  path: '/admin/heritage-college/devtools/project-inspector'
+  defaults:
+    _controller: '\Drupal\heritage_college_devtools\Controller\ProjectInspectorController::overview'
+    _title: 'Project Inspector'
+  requirements:
+    _permission: 'access heritage college devtools'

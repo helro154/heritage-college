@@ -2,8 +2,29 @@ heritage_college_devtools.dashboard:
   route_name: heritage_college_devtools.dashboard
   title: 'Dashboard'
   base_route: heritage_college_devtools.dashboard
-
+  weight: 0
+heritage_college_devtools.ai_assistant:
+  route_name: heritage_college_devtools.ai_assistant
+  title: 'AI Assistant'
+  base_route: heritage_college_devtools.dashboard
+  weight: 5
+heritage_college_devtools.module_generator:
+  route_name: heritage_college_devtools.module_generator
+  title: 'Module Generator'
+  base_route: heritage_college_devtools.dashboard
+  weight: 10
+heritage_college_devtools.route_explorer:
+  route_name: heritage_college_devtools.route_explorer
+  title: 'Routes'
+  base_route: heritage_college_devtools.dashboard
+  weight: 20
+heritage_college_devtools.project_inspector:
+  route_name: heritage_college_devtools.project_inspector
+  title: 'Project Inspector'
+  base_route: heritage_college_devtools.dashboard
+  weight: 30
 heritage_college_devtools.settings:
   route_name: heritage_college_devtools.settings
   title: 'Settings'
   base_route: heritage_college_devtools.dashboard
+  weight: 99
